@@ -6,8 +6,9 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class MstoreBffApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(MstoreBffApplication.class, args);
-	}
+    public static void main(String[] args) {
 
+		System.out.println("APPLICATION STARTING");
+        SpringApplication.run(MstoreBffApplication.class, args);
+    }
 }
